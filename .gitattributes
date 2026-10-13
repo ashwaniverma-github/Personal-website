@@ -1,0 +1,10 @@
+# Normalize line endings to LF everywhere
+* text=auto eol=lf
+
+# Binary assets
+*.ico binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.gif binary
