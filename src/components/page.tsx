@@ -8,23 +8,23 @@ const user = {
   projects: [
     {
       id: '1',
-      name: 'Feedinbox',
-      description: 'Collect user feedback to your inbox',
-      link: 'https://feedinbox.com',
-    },
-
-    {
-      id: '2',
       name: 'Jukebox Duo',
       description: 'Play music with your friends in perfect sync.',
       link: 'https://jukeboxduo.com',
     },
 
     {
-      id: '3',
+      id: '2',
       name: 'Clockin Duo',
       description: 'Study or work together online with a friend.',
       link: 'https://clockinduo.com',
+    },
+
+    {
+      id: '3',
+      name: 'Feedinbox',
+      description: 'Collect user feedback to your inbox',
+      link: 'https://feedinbox.com',
     },
   ],
 };
