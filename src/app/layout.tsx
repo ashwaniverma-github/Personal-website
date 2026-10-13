@@ -5,7 +5,7 @@ import './globals.css'
 const inter = Inter({ subsets: ['latin'] })
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://ashwaniverma.com'),
+  metadataBase: new URL('https://ashwaniv.me'),
   title: {
     default: 'Ashwani Verma - Dev building products to create small impacts in life',
     template: '%s | Ashwani Verma',
@@ -33,21 +33,12 @@ export const metadata: Metadata = {
     title: 'Ashwani Verma - Dev - Building products to create small impacts in life',
     description: 'Dev building products to create small impacts in life. Available for monthly retainer and freelance projects.',
     siteName: 'Ashwani Verma Product Portfolio',
-    images: [
-      {
-        url: '/og-image.png',
-        width: 1200,
-        height: 630,
-        alt: 'Ashwani Verma - Dev building products to create small impacts in life',
-      },
-    ],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Ashwani Verma - Dev - Building products to create small impacts in life',
     description: 'Dev building products to create small impacts in life. Available for monthly retainer and freelance projects.',
     creator: '@ashwanivermax',
-    images: ['/og-image.png'],
   },
 
   robots: {
