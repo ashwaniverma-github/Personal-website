@@ -19,13 +19,6 @@ const user = {
       description: 'Study or work together online with a friend.',
       link: 'https://clockinduo.com',
     },
-
-    {
-      id: '3',
-      name: 'Feedinbox',
-      description: 'Collect user feedback to your inbox',
-      link: 'https://feedinbox.com',
-    },
   ],
 };
 
