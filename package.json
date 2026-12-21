@@ -10,7 +10,6 @@
     "lint": "eslint"
   },
   "dependencies": {
-    "feedinbox": "^1.0.4",
     "lucide-react": "^0.553.0",
     "next": "16.1.0",
     "react": "19.2.0",
